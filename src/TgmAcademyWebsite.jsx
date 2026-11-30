@@ -307,7 +307,10 @@ export default function TgmAcademyWebsite() {
             A new standard for leadership in talent management.
           </motion.h2>
           <motion.p variants={fadeUp} className="mt-7 text-lg leading-9 text-[#35394D]">
-            Organized by That Good Media, TGM Academy is a training and development platform for emerging creative industry professionals. Its flagship course, the Talent Management Accelerator Programme, is built around execution, practical learning, industry access, and value-based representation.
+            TGM Academy is the learning and capacity-building arm of That Good Media, established to strengthen the business of creativity by developing a new generation of skilled professionals who can manage, grow and commercialise creative talent.
+          </motion.p>
+          <motion.p variants={fadeUp} className="mt-5 text-lg leading-9 text-[#35394D]">
+            Through practical training, industry-led learning and direct engagement with experienced professionals, TGM Academy equips aspiring and emerging talent managers with the knowledge and skills to build sustainable careers for creatives. Its long-term ambition is to train 10,000 talent managers by 2030, contributing to a more structured, professional and economically viable creative industry in Africa.
           </motion.p>
         </motion.div>
 
