@@ -312,7 +312,7 @@ export default function RegistrationForm() {
             You're registered for the Talent Management Accelerator Programme.
           </h1>
           <p className="mt-4 text-base leading-7 text-[#35394D]">
-            We've received your registration and payment. A confirmation has been sent to your email, and our admissions team will be in touch with next steps ahead of Cohort 1.
+            We've received your registration and payment. A confirmation has been sent to your email, and our admissions team will be in touch with next steps ahead of Cohort 2.
           </p>
           <a href="/" className="mt-8 inline-flex items-center justify-center rounded-full bg-[#EA4D25] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#EA4D25]/20 transition hover:bg-[#cf3f1d]">
             Back to TGM Academy
@@ -334,7 +334,7 @@ export default function RegistrationForm() {
             Register for the Talent Management Accelerator Programme
           </h1>
           <p className="mt-4 text-lg leading-8 text-[#35394D]">
-            Complete the form below to secure your spot in Cohort 1. Once submitted, you'll pay your programme fee securely through Paystack.
+            Complete the form below to secure your spot in Cohort 2. Once submitted, you'll pay your programme fee securely through Paystack.
           </p>
         </div>
 
