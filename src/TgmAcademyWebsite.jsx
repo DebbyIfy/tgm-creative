@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, CalendarDays, CheckCircle2, GraduationCap, Handshake, HeartHandshake, Menu, Sparkles, UsersRound, Wallet, X } from "lucide-react";
+import { ArrowRight, ChevronDown, CalendarDays, CheckCircle2, GraduationCap, Handshake, HeartHandshake, Menu, Sparkles, UsersRound, Wallet, X } from "lucide-react";
 import { motion, useInView } from "framer-motion";
 import heroImage from "./images/hero-image.png";
 import logoBlue from "./images/tgma-logo-coloured.png";
@@ -167,6 +167,16 @@ export default function TgmAcademyWebsite() {
             <a href="#about" className="hover:text-[#363A97]">About</a>
             <a href="#program" className="hover:text-[#363A97]">Programme</a>
             <a href="#experience" className="hover:text-[#363A97]">Experience</a>
+            <div className="group relative">
+              <button type="button" className="inline-flex items-center gap-1 hover:text-[#363A97]" aria-haspopup="true">
+                Cohorts <ChevronDown className="h-4 w-4 transition group-hover:rotate-180 group-focus-within:rotate-180" />
+              </button>
+              <div className="invisible absolute left-1/2 top-full z-50 w-40 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <div className="rounded-2xl border border-[#363A97]/10 bg-white p-2 shadow-lg">
+                  <a href="/cohort-1" className="block rounded-xl px-4 py-2 hover:bg-[#363A97]/5 hover:text-[#363A97]">Cohort 1</a>
+                </div>
+              </div>
+            </div>
             <a href="#apply" className="hover:text-[#363A97]">Apply</a>
           </div>
 
@@ -205,6 +215,13 @@ export default function TgmAcademyWebsite() {
                   {item.label}
                 </a>
               ))}
+              <p className="px-4 pb-1 pt-3 text-xs font-semibold uppercase tracking-wide text-[#35394D]/60">Cohorts</p>
+              <a
+                href="/cohort-1"
+                className="rounded-2xl px-4 py-3 text-base font-medium text-[#35394D] transition hover:bg-[#363A97]/5 hover:text-[#363A97]"
+              >
+                Cohort 1
+              </a>
               <div className="mt-4 flex flex-col gap-3 px-1">
                 <PrimaryButton />
                 <DonateButton />

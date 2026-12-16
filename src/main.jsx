@@ -5,6 +5,7 @@ import ErrorBoundary from "./ErrorBoundary.jsx";
 import TgmAcademyWebsite from "./TgmAcademyWebsite.jsx";
 import RegistrationForm from "./RegistrationForm.jsx";
 import DonationForm from "./DonationForm.jsx";
+import CohortOne from "./CohortOne.jsx";
 import NotFound from "./NotFound.jsx";
 
 const route = window.location.pathname.replace(/\/+$/, "");
@@ -16,6 +17,7 @@ function Router() {
   }
   if (route === "") return <TgmAcademyWebsite />;
   if (route === "/register") return <RegistrationForm />;
+  if (route === "/cohort-1") return <CohortOne />;
   if (route === "/sponsor") return <DonationForm />;
   return <NotFound />;
 }

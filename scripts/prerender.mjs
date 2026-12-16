@@ -6,6 +6,7 @@ import path from "node:path";
 const routes = [
   { path: "/", out: "index.html" },
   { path: "/register", out: "register/index.html" },
+  { path: "/cohort-1", out: "cohort-1/index.html" },
   { path: "/sponsor", out: "sponsor/index.html" },
   { path: "/__prerender_404__", out: "404.html" },
 ];
